@@ -72,7 +72,7 @@ export default function SignUp() {
                             sm={4}
                             md={7}
                             sx={{
-                                backgroundImage: 'url(https://wallpapercave.com/wp/wp13857846.jpg)',
+                                backgroundImage: 'url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7GfJaPI3_KkzOKQQ1-ZdXuJMnGeipVAgHlw&s)',
                                 backgroundRepeat: 'no-repeat',
                                 backgroundColor: (t) =>
                                     t.palette.mode === 'light' ? t.palette.grey[50] : t.palette.grey[900],

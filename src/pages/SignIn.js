@@ -44,7 +44,7 @@ const SignIn = ({ setLoggedIn }) => {
                     sm={4}
                     md={7}
                     sx={{
-                        backgroundImage: 'url(https://wallpapercave.com/wp/wp13857846.jpg)',
+                        backgroundImage: 'url(https://wallpapercave.com/uwp/uwp4195876.jpeg)',
                         backgroundRepeat: 'no-repeat',
                         backgroundColor: (t) =>
                             t.palette.mode === 'light' ? t.palette.grey[50] : t.palette.grey[900],

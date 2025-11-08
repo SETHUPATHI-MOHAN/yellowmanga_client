@@ -10,16 +10,16 @@ const Footer = () => {
           <Col md={3} sm={5} className='box'>
             <div className="logo">
               <ion-icon name="bag"></ion-icon>
-              <h1>Yellow Manga</h1>
+              <h1>player unknown battle ground</h1>
             </div>
-            <p>Unlock the door to a world of wonder and excitement with our diverse range of Japanese manga. Whether you're a seasoned fan or a curious newcomer, there's something here for everyone.</p>
+            <p>unleash the power of battle ground</p>
           </Col>
           <Col md={3} sm={5} className='box'>
             <h2>About Us</h2>
             <ul>
-              <li>Careers</li>
-              <li>Our Stores</li>
-              <li>Our Cares</li>
+              <li>co op play</li>
+              <li>multiplayer</li>
+              <li>online rpg</li>
               <li>Terms & Conditions</li>
               <li>Privacy Policy</li>
             </ul>
@@ -29,18 +29,18 @@ const Footer = () => {
             <ul>
               <li>Help Center </li>
               <li>demo</li>
-              <li>How to Buy </li>
-              <li>Track Your Order </li>
-              <li>Corporate & Bulk Purchasing </li>
+              <li>How to play </li>
+              <li>Track Your progress </li>
+              <li>monthly pass </li>
               <li>Returns & Refunds </li>
             </ul>
           </Col>
           <Col md={3} sm={5} className='box'>
             <h2>Contact Us</h2>
             <ul>
-              <li>123/234 lakshmi garden Erode TamilNadu</li>
-              <li>Email: hr@yellowmatics.com</li>
-              <li>Phone: 6379390543</li>
+              <li>PUBG</li>
+              <li> KRAFTON GAMES PRIVATE LIMITED</li>
+              <li> 866742590</li>
             </ul>
           </Col>
         </Row>
